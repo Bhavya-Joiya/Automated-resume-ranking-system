@@ -1,113 +1,119 @@
-#🚀 AI-Powered Automated Resume Ranking System
+# 🚀 AI-Powered Automated Resume Ranking System
 
-###An intelligent, NLP-driven resume screening system that automatically evaluates and ranks resumes based on job requirements.
+An intelligent, NLP-driven resume screening system that automatically evaluates and ranks resumes based on job requirements.
 
-#📌 Overview
+---
 
-###The Automated Resume Ranking System is a Python-based AI pipeline that:
+## 📌 Overview
 
-###📄 Extracts text from resumes (PDF format)
+The Automated Resume Ranking System is a Python-based AI pipeline that:
 
-###🧠 Parses and analyzes sections like Skills, Experience, Education
+- 📄 Extracts text from resumes (PDF format)
+- 🧠 Parses and analyzes sections like Skills, Experience, and Education
+- 📊 Applies rule-based scoring logic
+- 🏆 Ranks candidates automatically
+- 📁 Generates a final CSV output with rankings
 
-###📊 Applies rule-based scoring logic
+This project simulates a real-world Applicant Tracking System (ATS) used by recruiters to streamline candidate shortlisting.
 
-###🏆 Ranks candidates automatically
+---
 
-###📁 Generates a final CSV output with rankings
+## 🔥 Key Features
 
-###This project simulates a real-world Applicant Tracking System (ATS) used by recruiters to streamline candidate shortlisting.
+- ✅ AI-powered resume analysis  
+- ✅ NLP-based text extraction  
+- ✅ Automated scoring engine  
+- ✅ Modular architecture  
+- ✅ Scalable pipeline design  
+- ✅ Clean CSV ranking output  
+- ✅ Virtual environment support  
+- ✅ Recruiter-friendly structure  
 
-#🔥 Key Features
+---
 
-###✅ AI-powered resume analysis
+## 🛠️ Tech Stack
 
-###✅ NLP-based text extraction
+- Python 3.11  
+- pdfplumber – PDF text extraction  
+- pandas – Data handling & ranking  
+- Modular Python architecture  
+- Virtual Environment (venv)  
+- Git & GitHub version control  
 
-###✅ Automated scoring engine
+---
 
-###✅ Modular architecture
+## ⚙️ How It Works (Pipeline)
 
-###✅ Scalable pipeline design
+1. Resume PDFs are loaded  
+2. Text is extracted using NLP parsing  
+3. Sections are identified and cleaned  
+4. Features are engineered  
+5. Scoring logic is applied  
+6. Final ranked CSV is generated  
 
-###✅ Clean CSV ranking output
+---
 
-###✅ Virtual environment support
+## 🚀 How To Run This Project
 
-###✅ Recruiter-friendly structure
+### 1️⃣ Clone the Repository
 
-#🛠️ Tech Stack
+```bash
+git clone https://github.com/yourusername/resume-ranking.git
+cd resume-ranking
+```
 
-###Python 3.11
+### 2️⃣ Create Virtual Environment
 
-###pdfplumber – PDF text extraction
+```bash
+python -m venv venv
+venv\Scripts\activate
+```
 
-###pandas – Data handling & ranking
+### 3️⃣ Install Dependencies
 
-###Modular Python architecture
+```bash
+pip install -r requirements.txt
+```
 
-###Virtual Environment (venv)
+### 4️⃣ Run the Project
 
-###Git & GitHub version control
+```bash
+python main.py
+```
 
-#⚙️ How It Works (Pipeline)
+---
 
-###1️⃣ Resume PDFs are loaded
-###2️⃣ Text is extracted using NLP parsing
-###3️⃣ Sections are identified and cleaned
-###4️⃣ Features are engineered
-###5️⃣ Scoring logic is applied
-###6️⃣ Final ranked CSV is generated
+## 📁 Output
 
-#🚀 How To Run This Project
-###1️⃣ Clone the Repository
-###git clone https://github.com/yourusername/resume-ranking.git
-###cd resume-ranking
+The output file will be generated in:
 
-###2️⃣ Create Virtual Environment
-###python -m venv venv
-###venv\Scripts\activate
+```
+data/output/final_ranking.csv
+```
 
-###3️⃣ Install Dependencies
-###pip install -r requirements.txt
+---
 
-###4️⃣ Run the Project
-###python main.py
+## 🍴 How To Fork This Repository
 
+If you want to use or modify this project:
 
-###📁 Output file will be generated in:
+1. Click the **Fork** button on the top-right of this GitHub page.  
+2. GitHub will create a copy of this repository in your account.  
+3. Clone your forked repository:
 
-###data/output/final_ranking.csv
+```bash
+git clone https://github.com/yourusername/resume-ranking.git
+```
 
-#🍴 How To Fork This Repository (Super Easy Guide)
+Now you can freely modify and experiment 🚀
 
-###If you want to use or modify this project:
+---
 
-###Step 1
+## 🎯 Real-World Use Cases
 
-###Click the Fork button on the top-right of this GitHub page.
+- HR Resume Shortlisting  
+- Automated Candidate Screening  
+- Talent Analytics  
+- Resume-Job Matching Systems  
+- AI-based Recruitment Platforms  
 
-###Step 2
-
-###GitHub will create a copy of this repository in your account.
-
-###Step 3
-
-###Clone your forked repository:
-
-###git clone https://github.com/yourusername/resume-ranking.git
-
-
-###Now you can freely modify and experiment 🚀
-
-#🎯 Real-World Use Cases
-
-###HR Resume Shortlisting
-
-###Automated Candidate Screening
-
-###Talent Analytics
-
-###Resume-Job Matching Systems
-
-###AI-based Recruitment Platforms
